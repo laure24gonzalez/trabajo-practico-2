@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Gestor de Tareas",
+    "slug": "tp2-crud-sqlite",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android", "web"],
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "backgroundColor": "#f3f4f6"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#6366f1"
+      }
+    }
+  }
+}
